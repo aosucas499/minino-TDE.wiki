@@ -51,3 +51,7 @@
 
 ![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/minino-reboot2.png)
 
+13. Si al reiniciar el equipo el icono del Instalador de Minino continua en el escritorio, bórrelo.
+
+![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/minino-installer.png)
+
