@@ -23,3 +23,25 @@
 6. El instalador tiene varias formas de instalación, si tus conocimientos sobre particiones e instalación en Linux no son muy avanzadas y/o quieres instalarlo en un Pc del cual quieres borrar y no guardar nada del disco duro, use la opción **"Desasistido"**
 
 ![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/minino-desasistido.png)
+
+7. Escoja el idioma tecleando: es y pulsando la tecla Enter/Intro.
+
+![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/minino-language.png)
+
+8. Se recomienda la opción automática. Teclee: a y pulse la tecla Enter/Intro. 
+
+![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/minino-automatic.png)
+
+9. Para confirmar el tipo de instalación teclee: Si y pulse la tecla Enter/Intro.
+
+![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/minino-install.png)
+
+10. Escoja la distribución geográfica, seleccione Europa y posteriormente Madrid.
+
+![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/minino-time.png)
+![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/minino-time2.png)
+
+11. Para confirmar la instalación teclee: s y pulse la tecla Enter/Intro.
+
+![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/minino-confirm.png)
+
