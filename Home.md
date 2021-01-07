@@ -5,3 +5,5 @@
 Este proyecto nació con la idea de recuperar dispositivos antiguos que aún tenemos en los centros educativos de Andalucía. Posteriormente en un grupo de Telegram del proyecto de Transformación Digital Educativa de Andalucía se probó y tuvo muy buenos resultados, por lo que con la colaboración del compañero [jazvazquez](https://github.com/jasvazquez) y todo aquel que quiera sumarse intentamos mejorarlo aún más y solventar cualquier fallo o mejora que nos demanden l@s compañer@s. 
 
 Cualquier duda o fallo, así como si quieres colaborar eres libre de ayudarnos escribiendo aquí. [Issues](https://github.com/aosucas499/minino-TDE/issues) 
+
+### [Instrucciones de instalación](https://github.com/aosucas499/minino-TDE/wiki/Instalaci%C3%B3n)
