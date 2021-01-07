@@ -45,3 +45,9 @@
 
 ![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/minino-confirm.png)
 
+12. Apague o reinicie el sistema como observa en las imágenes, desenchufe el usb y vuelva a encender el equipo para probar el sistema instalado en su Pc.
+
+![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/minino-reboot.png)
+
+![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/minino-reboot2.png)
+
