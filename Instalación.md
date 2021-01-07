@@ -15,3 +15,11 @@
 4. Buscamos en el escritorio el icono "Instalador de Minino" y hacemos doble click para abrirlo.
 
 ![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/minino-installer.png)
+
+5. El instalador abrirá una ventana para pedir permisos de administrador, use la contraseña: usuario
+
+![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/minino-pass.png)
+
+6. El instalador tiene varias formas de instalación, si tus conocimientos sobre particiones e instalación en Linux no son muy avanzadas y/o quieres instalarlo en un Pc del cual quieres borrar y no guardar nada del disco duro, use la opción **"Desasistido"**
+
+![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/minino-desasistido.png)
