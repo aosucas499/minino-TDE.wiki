@@ -11,3 +11,7 @@
 3. Al iniciar el sistema usamos las credenciales: usuario = usuario y contraseña = usuario
 
 ![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/minino-user.png)
+
+4. Buscamos en el escritorio el icono "Instalador de Minino" y hacemos doble click para abrirlo.
+
+![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/minino-installer.png)
