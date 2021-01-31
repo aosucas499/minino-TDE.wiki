@@ -1,5 +1,4 @@
-1.	Descargar programa en la siguiente dirección:
-https://www.balena.io/etcher/
+1.	Descargar programa [en la siguiente dirección.](https://www.balena.io/etcher/)
  
 2.	Instalar el archivo descargado:
 Hacer doble click en archivo descargado:
