@@ -31,13 +31,15 @@ Minino-tde.iso
 
 6.	Seleccionamos “Flash from file” y buscamos la carpeta en donde se haya descargado la ISO y la seleccionamos:
 
+Nos quedaría algo así:
+
 ![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/Etcher7.png)
 
 
-Nos quedaría algo así:
-
 7.	Seleccionamos “Select target”
+
 ![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/Etcher8.png)
+
 Seleccionamos el Pen drive en el que se vaya a grabar la ISO.
  
 8.	Y ya solo nos queda seleccionar “Flash”.
