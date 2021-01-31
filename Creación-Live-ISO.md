@@ -17,16 +17,25 @@ balenaEtcher-Setup-1.5.115
 
 https://github.com/aosucas499/minino-TDE
 
-4.	Una vez descargada la ISO, se muestra un ejemplo:
 ![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/Etcher4.png)
-Minino-tde.iso
-5.	Abrimos el programa balenaEtcher:
+
+4.	Una vez descargada la ISO, se muestra un ejemplo:
+
 ![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/Etcher5.png)
-6.	Seleccionamos “Flash from file”
+
+Minino-tde.iso
+
+5.	Abrimos el programa balenaEtcher:
+
 ![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/Etcher6.png)
-Buscamos la carpeta en donde se haya descargado la ISO y la seleccionamos
-Nos quedaría algo así:
+
+6.	Seleccionamos “Flash from file” y buscamos la carpeta en donde se haya descargado la ISO y la seleccionamos:
+
 ![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/Etcher7.png)
+
+
+Nos quedaría algo así:
+
 7.	Seleccionamos “Select target”
 ![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/Etcher8.png)
 Seleccionamos el Pen drive en el que se vaya a grabar la ISO.
