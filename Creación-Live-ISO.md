@@ -1,4 +1,4 @@
-**1.	Descargar programa en la siguiente dirección:  https://www.balena.io/etcher/**
+**1.	Descargar programa [en la siguiente dirección.](https://www.balena.io/etcher/)**
 
 ![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/Etcher1.png)
  
@@ -13,9 +13,8 @@ balenaEtcher-Setup-1.5.115
 
 ![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/Etcher3.png)
 
-**3.	A continuación, descargamos la ISO en el siguiente enlace:**
+**3.	A continuación, descargamos la ISO [en el siguiente enlace](https://github.com/aosucas499/minino-TDE):**
 
-https://github.com/aosucas499/minino-TDE
 
 ![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/Etcher4.png)
 
@@ -50,7 +49,7 @@ Nos quedaría algo así:
 ![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/Etcher10.png)
 
 	
-**10.	 Si nos aparece a continuación esta imagen seleccionar “si” **
+**10.	 Si nos aparece a continuación esta imagen seleccionar “si”**
 
 ![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/Etcher11.png)
 
