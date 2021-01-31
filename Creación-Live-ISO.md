@@ -55,6 +55,7 @@ Nos quedaría algo así:
 ![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/Etcher11.png)
 
 Tendremos que seleccionar “si”
+
  
 **11.	Esperamos a que se monte la “ISO” en el pen drive.**
 
