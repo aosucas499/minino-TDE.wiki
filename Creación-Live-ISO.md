@@ -40,7 +40,7 @@ Nos quedaría algo así:
 
 ![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/Etcher8.png)
 
-**8. Seleccionamos el Pen drive en el que se vaya a grabar la ISO.
+**8. Seleccionamos el Pen drive en el que se vaya a grabar la ISO.**
 
 ![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/Etcher9.png)
 
