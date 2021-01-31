@@ -1,6 +1,6 @@
 # Pasos para la instalación de Minino TDE.
 
-1. Arrancamos el sistema con el usb insertado en el Pc, con la imagen [ISO](http://bit.ly/2KOpodK) grabada usando el programa [etcher](https://www.balena.io/etcher/) y la BIOS configurada para arrancar desde el usb. A continuación seleccionamos la opción del idioma.
+1. Arrancamos el sistema con el usb insertado en el Pc, con la imagen [ISO](http://bit.ly/2KOpodK) grabada usando el programa [etcher](https://www.balena.io/etcher/) (aquí encontrarás [instrucciones para su instalación y uso](https://github.com/aosucas499/minino-TDE/wiki/Creaci%C3%B3n-Live-ISO)) y la BIOS configurada para arrancar desde el usb. A continuación seleccionamos la opción del idioma.
 
 ![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/minino-grub.png)
 
