@@ -41,21 +41,23 @@ Nos quedaría algo así:
 ![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/Etcher8.png)
 
 Seleccionamos el Pen drive en el que se vaya a grabar la ISO.
+
+![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/Etcher9.png)
  
 **8.	Y ya solo nos queda seleccionar “Flash”.**
 
-![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/Etcher9.png)
+![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/Etcher10.png)
 	
 **9.	 Si nos aparece a continuación esta imagen:**
 
-![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/Etcher10.png)
+![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/Etcher11.png)
 
 Tendremos que seleccionar “si”
  
 **10.	Esperamos a que se monte la “ISO” en el pen drive.**
 
-![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/Etcher11.png)
+![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/Etcher12.png)
 
 **11.	Y listo, una vez terminamos cerramos el programa y sacamos el pen drive con la ISO montada.**
 
-![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/Etcher4.png)
+![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/Etcher13.png)
