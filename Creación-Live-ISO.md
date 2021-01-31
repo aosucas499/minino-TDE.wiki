@@ -1,4 +1,6 @@
-**1.	Descargar programa [en la siguiente dirección.](https://www.balena.io/etcher/)**
+**1.	Descargar programa en la siguiente dirección**
+
+# https://www.balena.io/etcher/)
 
 ![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/Etcher1.png)
  
