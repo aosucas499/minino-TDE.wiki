@@ -1,14 +1,12 @@
 # 1. En primer lugar llegaremos a synaptics de la siguiente manera:
 
-
-
+![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/Synaptic%201.png)
 
 # 2. En segundo lugar tendremos que actualizar los paquetes, tal y como nos muestra la siguiente imagen:
 
-
+![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/Synaptic%202.png)
 
 # 3. Por último, ya solo tendremos que ir a la barra de búsqueda el programa que deseemos (p.e. GIMP).
-
 
 
 
