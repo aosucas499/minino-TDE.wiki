@@ -10,8 +10,14 @@
 
 ![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/VirtualBox_minino%20TDE_synaptic_2.png)
 
+![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/VirtualBox_minino%20TDE_synaptic_3.png)
+
 
 # 4. Se marcan los paquetes a instalar y se aplican los cambios.
 
+![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/VirtualBox_minino%20TDE_synaptic_4.png)
 
+![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/VirtualBox_minino%20TDE_synaptic_5.png)
+
+![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/VirtualBox_minino%20TDE_synaptic_6.png)
 LISTO
