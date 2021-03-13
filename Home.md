@@ -8,7 +8,7 @@ Cualquier duda o fallo, así como si quieres colaborar eres libre de ayudarnos e
 
 ### [1. Creación USB live](https://github.com/aosucas499/minino-TDE/wiki/1.-Creaci%C3%B3n-Live-ISO)
 
-### [Instrucciones de instalación](https://github.com/aosucas499/minino-TDE/wiki/1.-Instalaci%C3%B3n)
+### [2.Instrucciones de instalación](https://github.com/aosucas499/minino-TDE/wiki/2.-Instalaci%C3%B3n)
 
 ### Enlace de la última ISO: http://bit.ly/2KOpodK 
 (enlace permanente aunque se actualice la ISO)
