@@ -8,6 +8,7 @@
 
 # 3. Por último, ya solo tendremos que ir a la barra de búsqueda el programa que deseemos (p.e. GIMP).
 
+![](https://github.com/aosucas499/minino-TDE/blob/main/tools/imagenes/VirtualBox_minino%20TDE_synaptic_2.png)
 
 
 # 4. Se marcan los paquetes a instalar y se aplican los cambios.
