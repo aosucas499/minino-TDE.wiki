@@ -12,3 +12,6 @@ Cualquier duda o fallo, así como si quieres colaborar eres libre de ayudarnos e
 
 ### Enlace de la última ISO: http://bit.ly/2KOpodK 
 (enlace permanente aunque se actualice la ISO)
+
+
+###[FAQ's](https://github.com/aosucas499/minino-TDE/wiki/FAQs)
