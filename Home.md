@@ -15,3 +15,5 @@ Cualquier duda o fallo, así como si quieres colaborar eres libre de ayudarnos e
 
 
 ### [FAQ's](https://github.com/aosucas499/minino-TDE/wiki/FAQs)
+
+### [Uso de Synaptics (búsqueda e instalación de programas)](https://github.com/aosucas499/minino-TDE/wiki/Uso-de-Synaptics)
