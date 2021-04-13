@@ -14,4 +14,4 @@ Cualquier duda o fallo, así como si quieres colaborar eres libre de ayudarnos e
 (enlace permanente aunque se actualice la ISO)
 
 
-###[FAQ's](https://github.com/aosucas499/minino-TDE/wiki/FAQs)
+### [FAQ's](https://github.com/aosucas499/minino-TDE/wiki/FAQs)
