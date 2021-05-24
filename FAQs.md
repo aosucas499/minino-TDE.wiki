@@ -27,7 +27,9 @@ Cuando vuelvas a entrar, tendrás tu panel inferior en su sitio 👍🏻
 1. Abrir una terminal y ejecutar el siguiente código, uno por línea:
 
 `git clone https://github.com/aosucas499/minino-tde`
+
 `cd minino-tde`
+
 `./updateToRolling.sh`
 
 2. Nos pedirá la contraseña del usuario que estamos utilizando, la introduciremos y pulsaremos la tecla "Enter".
