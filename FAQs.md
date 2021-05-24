@@ -32,6 +32,14 @@ Cuando vuelvas a entrar, tendrás tu panel inferior en su sitio 👍🏻
 
 `./updateToRolling.sh`
 
+![](https://user-images.githubusercontent.com/72696244/119392112-96409880-bccf-11eb-985c-840f87d89231.png)
+
 2. Nos pedirá la contraseña del usuario que estamos utilizando, la introduciremos y pulsaremos la tecla "Enter".
 
+![](https://user-images.githubusercontent.com/72696244/119392128-9b9de300-bccf-11eb-81a5-b8cfcad09fe4.png)
+
 3. Nos preguntará si queremos actualizar a la nueva versión. Pulsaremos en "Sí".
+
+![](https://user-images.githubusercontent.com/72696244/119392136-9e003d00-bccf-11eb-8d2a-757603e8609a.png)
+
+4. Por último, nos avisará de que el equipo se va a reiniciar, dejamos que lo haga y a continuación iniciará el sistema totalmente actualizado a la versión "rolling".
